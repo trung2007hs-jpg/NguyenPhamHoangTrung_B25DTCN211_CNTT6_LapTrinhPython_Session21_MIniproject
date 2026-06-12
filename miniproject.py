@@ -110,19 +110,19 @@ def main():
         try:
             choice = int(input('Mời chọn chức năng (1-5): '))
             match choice:
-                case '1':
+                case 1:
                     show_devices(devices)
-                case '2':
+                case 2:
                     update_index(devices)
-                case '3':
+                case 3:
                     active_warning_overload(devices)
-                case '4':
+                case 4:
                     print('\n--- TÍNH TOÁN CHI PHÍ NĂNG LƯỢNG TOÀN NHÀ MÁY ---')
                     total_kwh, discount, total_vnd = calculate_total_electric(devices)
                     print(f"Tổng lượng điện tiêu thụ thực tế : {total_kwh:,} kWh")
                     print(f"Phần trăm chiết khấu áp dụng    : {discount}%")
                     print(f"Tổng tiền điện sau chiết khấu   : {total_vnd:,.0f} VND")
-                case '5':
+                case 5:
                     print('Cảm ơn bạn đã sử dụng phần mềm Smart Energy Monitor!')
                     print('[Chương trình kết thúc]')
                     break
